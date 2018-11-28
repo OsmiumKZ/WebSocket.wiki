@@ -30,7 +30,7 @@ http://translit.osmium.kz/api/text ?
 ## Получить слова исключения
 ### URL
 ```URL
-https://translit.osmium.kz/api/word
+http://translit.osmium.kz/api/word
 ```
 
 ### JSON [200]
@@ -53,7 +53,7 @@ https://translit.osmium.kz/api/word
 ## Получить символы казахской латиницы
 ### URL
 ```URL
-https://translit.osmium.kz/api/symbol
+http://translit.osmium.kz/api/symbol
 ```
 
 ### JSON [200]
