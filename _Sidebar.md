@@ -1,0 +1,6 @@
+* [Home](https://github.com/OsmiumKZ/WebSocket/wiki)
+  * [Translit](https://github.com/OsmiumKZ/WebSocket/wiki/Translit)
+    * [GET](https://github.com/OsmiumKZ/WebSocket/wiki/Translit-GET)
+    * [POST](https://github.com/OsmiumKZ/WebSocket/wiki/Translit-POST)
+    * [PUT](https://github.com/OsmiumKZ/WebSocket/wiki/Translit-PUT)
+    * [DELETE](https://github.com/OsmiumKZ/WebSocket/wiki/Translit-DELETE)
