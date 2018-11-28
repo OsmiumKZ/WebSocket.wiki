@@ -8,7 +8,7 @@
 ## Удаление исключающего слова
 ### URL
 ```URL
-https://translit.osmium.kz/api/word ?
+http://translit.osmium.kz/api/word ?
 & token <String>
 & id    <Integer>
 ```
@@ -32,7 +32,7 @@ https://translit.osmium.kz/api/word ?
 ## Удаление символа на латинице
 ### URL
 ```URL
-https://translit.osmium.kz/api/symbol ?
+http://translit.osmium.kz/api/symbol ?
 & token <String>
 & id    <Integer>
 ```
