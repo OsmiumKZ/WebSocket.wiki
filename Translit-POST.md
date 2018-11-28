@@ -8,7 +8,7 @@
 ## Создание исключающего слова
 ### URL
 ```URL
-https://translit.osmium.kz/api/word
+http://translit.osmium.kz/api/word
 & token <String>
 & cyrl  <String>
 & latn  <String>
@@ -38,7 +38,7 @@ https://translit.osmium.kz/api/word
 ## Создание символа на латинице
 ### URL
 ```URL
-https://translit.osmium.kz/api/symbol
+http://translit.osmium.kz/api/symbol
 & token <String>
 & cyrl  <String>
 & latn  <String>
