@@ -8,7 +8,7 @@
 ## Изменение исключающего слова
 ### URL
 ```URL
-https://translit.osmium.kz/api/word ?
+http://translit.osmium.kz/api/word ?
     & token <String>
     & id    <Integer>
 [-] & cyrl  <String>
@@ -36,7 +36,7 @@ https://translit.osmium.kz/api/word ?
 ## Изменение символа на латинице
 ### URL
 ```URL
-https://translit.osmium.kz/api/symbol ?
+http://translit.osmium.kz/api/symbol ?
     & token <String>
     & id    <Integer>
 [-] & cyrl  <String>
