@@ -4,3 +4,8 @@
     * [POST](https://github.com/OsmiumKZ/WebSocket/wiki/Translit-POST)
     * [PUT](https://github.com/OsmiumKZ/WebSocket/wiki/Translit-PUT)
     * [DELETE](https://github.com/OsmiumKZ/WebSocket/wiki/Translit-DELETE)
+  * [Account](https://github.com/OsmiumKZ/WebSocket/wiki/Translit)
+    * [GET](https://github.com/OsmiumKZ/WebSocket/wiki/Account-GET)
+    * [POST](https://github.com/OsmiumKZ/WebSocket/wiki/Account-POST)
+    * [PUT](https://github.com/OsmiumKZ/WebSocket/wiki/Account-PUT)
+    * [DELETE](https://github.com/OsmiumKZ/WebSocket/wiki/Account-DELETE)
